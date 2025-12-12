@@ -1,0 +1,7 @@
+BugMirt
+A text based adventure game made in Rust.
+
+You wake up dazed, in a somewhat confused state. You look around and found yourself in a small clearing in a lush forest.
+There is only a single way forward among the dense bushes that surrounds you and that is to go north.
+Infront of you, you see a what looks like a chest. It is obvious that the chest is not natural.
+What would you like to do?
