@@ -4,7 +4,7 @@ pub enum Commands {
     Quit,
 }
 
-fn get_command(input: &str) -> Commands {
+pub fn get_command(input: &str) -> Commands {
     if input.eq("quit") {
         Commands::Quit
     } else {
